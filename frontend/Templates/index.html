@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Enquiry System</title>
+</head>
+<body>
+
+    <h2>Student Enquiry Form</h2>
+
+
+    <!-- 🔥 FORM START -->
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Save</button>
+    </form>
+    <!-- FORM END -->
+
+    <hr>
+
+   
+   
+</body>
+</html>
